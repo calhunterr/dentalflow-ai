@@ -1,0 +1,43 @@
+{
+  "slots": [
+    {
+      "id": 1,
+      "date": "2026-06-30",
+      "time": "09:00",
+      "taken": false
+    },
+    {
+      "id": 2,
+      "date": "2026-06-30",
+      "time": "09:40",
+      "taken": false
+    },
+    {
+      "id": 3,
+      "date": "2026-06-30",
+      "time": "10:20",
+      "taken": false
+    },
+    {
+      "id": 4,
+      "date": "2026-06-30",
+      "time": "11:00",
+      "taken": false
+    },
+    {
+      "id": 5,
+      "date": "2026-06-30",
+      "time": "13:30",
+      "taken": false
+    },
+    {
+      "id": 6,
+      "date": "2026-06-30",
+      "time": "14:10",
+      "taken": false
+    }
+  ],
+  "bookings": [],
+  "taskQueue": [],
+  "nextId": 7
+}
